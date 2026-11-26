@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mohamed Khaled — Home Appliance &amp; Equipment Maintenance Technician</title>
+<meta name="description" content="Portfolio of Mohamed Khaled (Mohamed Amin Omar Salem), home appliance and equipment maintenance technician in Riyadh, Saudi Arabia.">
+<style>
+:root{
+  --ink:#0f172a; --ink2:#1e293b; --muted:#64748b; --line:#e2e8f0;
+  --accent:#d97706; --accent-soft:#fef3c7; --bg:#f8fafc; --card:#ffffff;
+  --ok:#15803d; --warn:#b91c1c;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+/* Header */
+header.site{background:var(--ink);color:#fff;padding:56px 0 48px}
+header.site .kicker{color:var(--accent);font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:13px}
+header.site h1{font-size:40px;line-height:1.15;margin:10px 0 2px}
+header.site .ar{color:#94a3b8;font-size:20px;margin-bottom:10px}
+header.site .role{font-size:19px;color:#e2e8f0;max-width:640px}
+header.site .loc{color:#94a3b8;margin-top:12px;font-size:15px}
+nav.top{background:var(--ink2);position:sticky;top:0;z-index:50}
+nav.top .wrap{display:flex;gap:4px;flex-wrap:wrap}
+nav.top a{color:#cbd5e1;padding:12px 14px;font-size:14px;display:block}
+nav.top a:hover{color:#fff;text-decoration:none;background:rgba(255,255,255,.06)}
+/* Sections */
+section{padding:44px 0}
+section h2{font-size:26px;margin-bottom:6px}
+section .sub{color:var(--muted);margin-bottom:22px;font-size:15px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+/* Experience */
+.job{border-left:3px solid var(--accent);padding:4px 0 4px 18px;margin-bottom:22px}
+.job h3{font-size:18px}
+.job .where{color:var(--muted);font-size:14px;margin:2px 0 8px}
+.job ul{padding-left:20px;color:var(--ink2)}
+.job li{margin-bottom:4px}
+/* Skills */
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;color:var(--ink2)}
+/* Projects */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.proj{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;display:flex;flex-direction:column;transition:box-shadow .15s}
+.proj:hover{box-shadow:0 6px 18px rgba(15,23,42,.08)}
+.proj .tag{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);border-radius:6px;padding:3px 8px;align-self:flex-start}
+.proj h3{font-size:17px;margin:10px 0 6px}
+.proj p{font-size:14px;color:var(--muted);flex:1}
+.proj a.open{margin-top:12px;font-weight:600;font-size:14px}
+.note{font-size:13px;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:10px;padding:12px 16px;margin-bottom:20px}
+/* Contact */
+.contact-list{list-style:none}
+.contact-list li{margin-bottom:10px;font-size:16px}
+.contact-list .lbl{color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.06em;display:block}
+footer{background:var(--ink);color:#94a3b8;padding:28px 0;font-size:13px;margin-top:20px}
+/* Tool pages */
+.tool-page{display:none;padding:40px 0 60px}
+.tool-page.active{display:block}
+.tool-head{margin-bottom:20px}
+.tool-head .back{font-size:14px}
+.tool-head h2{margin:8px 0 4px}
+.tool-head p{color:var(--muted);font-size:15px;max-width:640px}
+.demo-badge{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);border-radius:6px;padding:3px 8px;margin-left:8px;vertical-align:middle}
+/* Forms & tables */
+fieldset{border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:16px;background:#fff}
+legend{font-weight:600;font-size:14px;padding:0 8px}
+.frow{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:10px}
+.frow label{display:flex;flex-direction:column;font-size:13px;color:var(--muted);flex:1;min-width:140px}
+input,select,textarea{border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:14px;font-family:inherit;color:var(--ink);background:#fff}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--accent-soft);border-color:var(--accent)}
+button,.btn{background:var(--ink);color:#fff;border:none;border-radius:8px;padding:9px 16px;font-size:14px;cursor:pointer;font-family:inherit}
+button:hover{background:var(--ink2)}
+button.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
+button.ghost:hover{background:var(--bg)}
+button.warn{background:#fff;color:var(--warn);border:1px solid #fecaca}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:14px;margin-top:8px}
+th,td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#f1f5f9;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+tr:last-child td{border-bottom:none}
+.pill{font-size:12px;border-radius:999px;padding:2px 10px;font-weight:600}
+.pill.done{background:#dcfce7;color:var(--ok)}
+.pill.open{background:#fef9c3;color:#a16207}
+.pill.low{background:#fee2e2;color:var(--warn)}
+.total-row{font-weight:700;background:#f8fafc}
+.result-box{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px;margin-top:14px;font-size:15px}
+.big-num{font-size:30px;font-weight:700;color:var(--ink)}
+.hint{font-size:13px;color:var(--muted);margin-top:6px}
+.hidden{display:none}
+canvas{max-width:100%}
+@media print{
+  nav.top,header.site,footer,.no-print,#home{display:none!important}
+  .tool-page.active{display:block!important;padding:0}
+  body{background:#fff}
+}
+@media (max-width:600px){
+  header.site h1{font-size:30px}
+  th,td{padding:7px 8px;font-size:13px}
+}
+</style>
+</head>
+<body>
+
+<div id="home">
+<header class="site">
+  <div class="wrap">
+    <div class="kicker">Portfolio</div>
+    <h1>Mohamed Khaled</h1>
+    <div class="ar">محمد أمين عمر سالم</div>
+    <div class="role">Home Appliance &amp; Equipment Maintenance Technician</div>
+    <div class="loc">Riyadh, Saudi Arabia</div>
+  </div>
+</header>
+
+<nav class="top no-print">
+  <div class="wrap">
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<section id="about">
+  <h2>Professional Profile</h2>
+  <div class="card">
+    <p>Hands-on maintenance technician with 10+ years of experience in home appliances and equipment, excluding air-conditioning systems. Combines practical troubleshooting and repair experience with warehouse operations exposure in Egypt and Saudi Arabia, plus accounting experience. Committed to safe work practices, accurate fault identification, efficient repairs, and dependable service.</p>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Professional Experience</h2>
+  <p class="sub">Roles across maintenance, warehouse operations and accounting.</p>
+
+  <div class="job">
+    <h3>Maintenance Technician</h3>
+    <div class="where">Al Kayan Al Masi Trading Establishment &middot; Riyadh, Saudi Arabia &middot; 2022 – Present</div>
+    <ul>
+      <li>Maintain and repair home appliances and equipment, excluding air conditioners.</li>
+      <li>Inspect equipment, identify faults, and perform appropriate maintenance and repair tasks.</li>
+      <li>Follow safe work practices and support reliable equipment operation.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <h3>Warehouse Keeper</h3>
+    <div class="where">Hindi Petroleum Services Company &middot; Egypt &middot; 2021 – 2022</div>
+    <ul>
+      <li>Supported stock organization, storage, and day-to-day warehouse operations.</li>
+      <li>Helped maintain orderly inventory and accessible storage areas.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <h3>Accountant</h3>
+    <div class="where">About 2 years &middot; details on request</div>
+    <ul>
+      <li>Practical accounting work alongside technical roles.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Technical Skills</h2>
+  <p class="sub">Core competencies from day-to-day repair and warehouse work.</p>
+  <div class="chips">
+    <span>Home appliance maintenance</span>
+    <span>Equipment troubleshooting</span>
+    <span>Fault diagnosis &amp; repair</span>
+    <span>Preventive maintenance</span>
+    <span>Electrical &amp; mechanical fault checks</span>
+    <span>Safe tool handling</span>
+    <span>Warehouse &amp; inventory control</span>
+    <span>Problem-solving &amp; teamwork</span>
+    <span>Attention to detail</span>
+    <span>Customer-focused service</span>
+    <span>Time management</span>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education &amp; Recognition</h2>
+  <div class="card">
+    <h3 style="font-size:17px">Bachelor's Degree in Management Information Systems</h3>
+    <p style="color:var(--muted);font-size:14px;margin:4px 0 14px">Delta Higher Institute for Computers, Mansoura, Egypt &middot; May 2022 &middot; Grade: Good</p>
+    <h3 style="font-size:17px">Certificate of Appreciation</h3>
+    <p style="color:var(--muted);font-size:14px;margin-top:4px">2023 &middot; Awarded for excellent work performance in a catering role.</p>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects &amp; Sample Tools</h2>
+  <p class="sub">Ten working tools built around maintenance, inventory and accounting workflows.</p>
+  <div class="note">These are <strong>sample tools</strong> built for this portfolio to demonstrate practical workflows. They run entirely in your browser and store data only on your device. They are demonstrations, not past client work.</div>
+  <div class="grid" id="project-grid"></div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p class="sub">Available for maintenance technician roles in Riyadh and across Saudi Arabia.</p>
+  <div class="card">
+    <ul class="contact-list">
+      <li><span class="lbl">Phone / WhatsApp</span><a href="tel:+966563246682">+966 56 324 6682</a></li>
+      <li><span class="lbl">Email</span><a href="mailto:mmn987nn@gmail.com">mmn987nn@gmail.com</a></li>
+      <li><span class="lbl">Location</span>Riyadh, Saudi Arabia</li>
+      <li><span class="lbl">Languages</span>Arabic (native), English</li>
+    </ul>
+  </div>
+</section>
+
+</main>
+</div><!-- /home -->
+
+<!-- ===================== TOOL PAGES ===================== -->
+<main class="wrap">
+
+<section class="tool-page" id="tool-maintlog">
+  <div class="tool-head">
+    <a class="back" href="#home">&larr; Back to portfolio</a>
+    <h2>Maintenance Log Tracker <span class="demo-badge">Sample tool</span></h2>
+    <p>Record each repair job: appliance, reported fault, action taken and status. Entries are saved in your browser and can be exported to CSV.</p>
+  </div>
+  <fieldset class="no-print">
+    <legend>New log entry</legend>
+    <div class="frow">
+      <label>Date <input type="date" id="ml-date"></label>
+      <label>Appliance <input type="text" id="ml-appliance" placeholder="e.g. Washing machine"></label>
+      <label>Brand / model <input type="text" id="ml-model" placeholder="optional"></label>
+    </div>
+    <div class="frow">
+      <label>Reported fault <input type="text" id="ml-fault" placeholder="e.g. Not draining"></label>
+      <label>Action taken <input type="text" id="ml-action" placeholder="e.g. Cleaned drain pump filter"></label>
+      <label>Status
+        <select id="ml-status"><option>Open</option><option>Completed</option></select>
+      </label>
+    </div>
+    <button id="ml-add">Add entry</button>
+  </fieldset>
+  <div class="frow no-print" style="align-items:center">
+    <label style="max-width:220px">Filter by status
+      <select id="ml-filter"><option value="">All</option><option>Open</option><option>Completed</option></select>
+    </label>
+    <button class="ghost" id="ml-export">Export CSV</button>
+  </div>
+  <table>
+    <thead><tr><th>Date</th><th>Appliance</th><th>Fault</th><th>Action</th><th>Status</th><th class="no-print"></th></tr></thead>
+    <tbody id="ml-rows"></tbody>
+  </table>
+  <p class="hint" id="ml-count"></p>
+</section>
+
+<section class="tool-page" id="tool-scheduler">
+  <div class="tool-head">
+    <a class="back" href="#home">&larr; Back to portfolio</a>
+    <h2>Preventive Maintenance Scheduler <span class="demo-badge">Sample tool</span></h2>
+    <p>Add appliances with a service interval and last service date. The scheduler computes the next due date and highlights anything due within 30 days.</p>
+  </div>
+  <fieldset class="no-print">
+    <legend>New appliance</legend>
+    <div class="frow">
+      <label>Appliance <input type="text" id="pm-name" placeholder="e.g. Refrigerator"></label>
+      <label>Service interval (months) <input type="number" id="pm-interval" min="1" value="6"></label>
+      <label>Last service date <input type="date" id="pm-last"></label>
+    </div>
+    <button id="pm-add">Add appliance</button>
+  </fieldset>
+  <table>
+    <thead><tr><th>Appliance</th><th>Interval</th><th>Last service</th><th>Next due</th><th>Status</th><th class="no-print"></th></tr></thead>
+    <tbody id="pm-rows"></tbody>
+  </table>
+</section>
+
+<section class="tool-page" id="tool-diagnosis">
+  <div class="tool-head">
+    <a class="back" href="#home">&larr; Back to portfolio</a>
+    <h2>Fault Diagnosis Checklist <span class="demo-badge">Sample tool</span></h2>
+    <p>Pick an appliance and symptom to see the usual checks, in the order a technician would work through them. General guidance only.</p>
+  </div>
+  <fieldset class="no-print">
+    <legend>Start diagnosis</legend>
+    <div class="frow">
+      <label>Appliance
+        <select id="dg-appliance">
+          <option value="">Choose…</option>
+          <option>Washing machine</option>
+          <option>Refrigerator</option>
+          <option>Oven / cooker</option>
+          <option>Dishwasher</option>
+          <option>Dryer</option>
+          <option>Microwave</option>
+        </select>
+      </label>
+      <label>Symptom <select id="dg-symptom" disabled><option>Choose an appliance first</option></select></label>
+    </div>
+  </fieldset>
+  <div class="result-box hidden" id="dg-result"></div>
+  <p class="hint">Safety first: always disconnect power before opening any appliance, and use insulated tools. This checklist is general guidance, not a substitute for on-site inspection.</p>
+</section>
+
+<section class="tool-page" id="tool-inventory">
+  <div class="tool-head">
+    <a class="back" href="#home">&larr; Back to portfolio</a>
+    <h2>Parts Inventory Tracker <span class="demo-badge">Sample tool</span></h2>
+    <p>Track spare parts with quantities and minimum levels. Items at or below their minimum are flagged so stock never quietly runs out.</p>
+  </div>
+  <fieldset class="no-print">
+    <legend>New part</legend>
+    <div class="frow">
+      <label>Part name <input type="text" id="iv-name" placeholder="e.g. Drain pump"></label>
+      <label>Part number <input type="text" id="iv-sku" placeholder="optional"></label>
+      <label>Quantity <input type="number" id="iv-qty" min="0" value="1"></label>
+      <label>Minimum level <input type="number" id="iv-min" min="0" value="1"></label>
+    </div>
+    <button id="iv-add">Add part</button>
+  </fieldset>
+  <table>
+    <thead><tr><th>Part</th><th>Number</th><th>Qty</th><th>Min</th><th>Status</th><th class="no-print">Adjust</th></tr></thead>
+    <tbody id="iv-rows"></tbody>
+  </table>
+</section>
+
+<section class="tool-page" id="tool-quote">
+  <div class="tool-head">
+    <a class="back" href="#home">&larr; Back to portfolio</a>
+    <h2>Repair Quote Calculator <span class="demo-badge">Sample tool</span></h2>
+    <p>Build a repair quote from parts and labour lines, with optional 15% VAT. Print or save it as PDF from the browser.</p>
+  </div>
+  <fieldset class="no-print">
+    <legend>Quote details</legend>
+    <div class="frow">
+      <label>Customer name <input type="text" id="qt-customer" placeholder="Customer"></label>
+      <label>Date <input type="date" id="qt-date"></label>
+      <label style="flex-direction:row;align-items:center;gap:8px;margin-top:18px"><input type="checkbox" id="qt-vat" checked style="width:auto"> Add 15% VAT</label>
+    </div>
+  </fieldset>
+  <fieldset class="no-print">
+    <legend>Add line</legend>
+    <div class="frow">
+      <label>Description <input type="text" id="qt-desc" placeholder="e.g. Heating element"></label>
+      <label>Type <select id="qt-type"><option>Part</option><option>Labour</option></select></label>
+      <label>Qty <input type="number" id="qt-qty" min="1" value="1"></label>
+      <label>Unit price (SAR) <input type="number" id="qt-price" min="0" step="0.01" value="0"></label>
+    </div>
+    <button id="qt-add">Add line</button>
+  </fieldset>
+  <div id="qt-preview"></div>
+  <div class="no-print" style="margin-top:12px"><button class="ghost" onclick="window.print()">Print / save PDF</button></div>
+</section>
+
+<section class="tool-page" id="tool-ledger">
+  <div class="tool-head">
+    <a class="back" href="#home">&larr; Back to portfolio</a>
+    <h2>Simple Ledger <span class="demo-badge">Sample tool</span></h2>
+    <p>A straightforward money-in / money-out ledger with a running balance, monthly totals and CSV export.</p>
+  </div>
+  <fieldset class="no-print">
+    <legend>New entry</legend>
+    <div class="frow">
+      <label>Date <input type="date" id="lg-date"></label>
+      <label>Description <input type="text" id="lg-desc" placeholder="e.g. Parts purchase"></label>
+      <label>Type <select id="lg-type"><option value="out">Money out</option><option value="in">Money in</option></select></label>
+      <label>Amount (SAR) <input type="number" id="lg-amount" min="0" step="0.01" placeholder="0.00"></label>
+    </div>
+    <button id="lg-add">Add entry</button>
+  </fieldset>
+  <div class="result-box no-print" id="lg-summary"></div>
+  <table>
+    <thead><tr><th>Date</th><th>Description</th><th>In</th><th>Out</th><th>Balance</th><th class="no-print"></th></tr></thead>
+    <tbody id="lg-rows"></tbody>
+  </table>
+  <div class="no-print" style="margin-top:10px"><button class="ghost" id="lg-export">Export CSV</button></div>
+</section>
+
+<section class="tool-page" id="tool-invoice">
+  <div class="tool-head">
+    <a class="back" href="#home">&larr; Back to portfolio</a>
+    <h2>Invoice Generator <span class="demo-badge">Sample tool</span></h2>
+    <p>Create a clean invoice with line items and 15% VAT, then print or save it as PDF.</p>
+  </div>
+  <fieldset class="no-print">
+    <legend>Invoice header</legend>
+    <div class="frow">
+      <label>From (your name) <input type="text" id="in-from" value="Mohamed Khaled"></label>
+      <label>Bill to <input type="text" id="in-to" placeholder="Client name"></label>
+      <label>Invoice # <input type="text" id="in-num" value="INV-001"></label>
+      <label>Date <input type="date" id="in-date"></label>
+    </div>
+  </fieldset>
+  <fieldset class="no-print">
+    <legend>Add item</legend>
+    <div class="frow">
+      <label>Description <input type="text" id="in-desc" placeholder="Service or item"></label>
+      <label>Qty <input type="number" id="in-qty" min="1" value="1"></label>
+      <label>Unit price (SAR) <input type="number" id="in-price" min="0" step="0.01" value="0"></label>
+    </div>
+    <button id="in-add">Add item</button>
+  </fieldset>
+  <div id="in-preview"></div>
+  <div class="no-print" style="margin-top:12px"><button class="ghost" onclick="window.print()">Print / save PDF</button></div>
+</section>
+
+<section class="tool-page" id="tool-expenses">
+  <div class="tool-head">
+    <a class="back" href="#home">&larr; Back to portfolio</a>
+    <h2>Expense Tracker <span class="demo-badge">Sample tool</span></h2>
+    <p>Log expenses by category and see where the money goes, with totals and a simple chart.</p>
+  </div>
+  <fieldset class="no-print">
+    <legend>New expense</legend>
+    <div class="frow">
+      <label>Date <input type="date" id="ex-date"></label>
+      <label>Category
+        <select id="ex-cat"><option>Parts</option><option>Tools</option><option>Transport</option><option>Fuel</option><option>Meals</option><option>Other</option></select>
+      </label>
+      <label>Amount (SAR) <input type="number" id="ex-amount" min="0" step="0.01" placeholder="0.00"></label>
+      <label>Note <input type="text" id="ex-note" placeholder="optional"></label>
+    </div>
+    <button id="ex-add">Add expense</button>
+  </fieldset>
+  <div class="result-box"><strong>Total: </strong><span class="big-num" id="ex-total">0</span> SAR
+    <canvas id="ex-chart" width="640" height="220" style="display:block;margin-top:10px"></canvas>
+  </div>
+  <table>
+    <thead><tr><th>Date</th><th>Category</th><th>Note</th><th>Amount</th><th class="no-print"></th></tr></thead>
+    <tbody id="ex-rows"></tbody>
+  </table>
+</section>
+
+<section class="tool-page" id="tool-vat">
+  <div class="tool-head">
+    <a class="back" href="#home">&larr; Back to portfolio</a>
+    <h2>VAT Calculator (Saudi Arabia) <span class="demo-badge">Sample tool</span></h2>
+    <p>Add or remove 15% VAT, in either direction. Useful for quick quotes and checking invoices.</p>
+  </div>
+  <fieldset>
+    <legend>Calculate</legend>
+    <div class="frow">
+      <label>Amount (SAR) <input type="number" id="vt-amount" min="0" step="0.01" value="100"></label>
+      <label>Direction
+        <select id="vt-dir">
+          <option value="add">Add VAT to a net amount</option>
+          <option value="remove">Remove VAT from a gross amount</option>
+        </select>
+      </label>
+      <label>VAT rate % <input type="number" id="vt-rate" min="0" step="0.1" value="15"></label>
+    </div>
+  </fieldset>
+  <div class="result-box" id="vt-result"></div>
+</section>
+
+<section class="tool-page" id="tool-currency">
+  <div class="tool-head">
+    <a class="back" href="#home">&larr; Back to portfolio</a>
+    <h2>Currency Converter <span class="demo-badge">Sample tool</span></h2>
+    <p>Convert between SAR, EGP and USD. Rates are editable samples, update them from a current source before relying on a conversion.</p>
+  </div>
+  <fieldset>
+    <legend>Convert</legend>
+    <div class="frow">
+      <label>Amount <input type="number" id="cc-amount" min="0" step="0.01" value="100"></label>
+      <label>From <select id="cc-from"><option>SAR</option><option>EGP</option><option>USD</option></select></label>
+      <label>To <select id="cc-to"><option>EGP</option><option>SAR</option><option>USD</option></select></label>
+    </div>
+  </fieldset>
+  <fieldset class="no-print">
+    <legend>Sample rates (per 1 USD) — editable</legend>
+    <div class="frow">
+      <label>SAR per USD <input type="number" id="cc-r-sar" step="0.0001" value="3.75"></label>
+      <label>EGP per USD <input type="number" id="cc-r-egp" step="0.01" value="48"></label>
+    </div>
+  </fieldset>
+  <div class="result-box" id="cc-result"></div>
+</section>
+
+<section class="tool-page" id="tool-workorder">
+  <div class="tool-head">
+    <a class="back" href="#home">&larr; Back to portfolio</a>
+    <h2>Work Order Form <span class="demo-badge">Sample tool</span></h2>
+    <p>Fill in a printable work order for a repair visit: customer, appliance, fault, agreed work and sign-off.</p>
+  </div>
+  <fieldset class="no-print">
+    <legend>Work order</legend>
+    <div class="frow">
+      <label>Order # <input type="text" id="wo-num" value="WO-001"></label>
+      <label>Date <input type="date" id="wo-date"></label>
+      <label>Customer <input type="text" id="wo-customer" placeholder="Customer name"></label>
+      <label>Phone <input type="text" id="wo-phone" placeholder="Customer phone"></label>
+    </div>
+    <div class="frow">
+      <label>Appliance <input type="text" id="wo-appliance" placeholder="e.g. Dishwasher"></label>
+      <label>Brand / model <input type="text" id="wo-model" placeholder="optional"></label>
+    </div>
+    <div class="frow">
+      <label>Reported fault <textarea id="wo-fault" rows="2" placeholder="What the customer reports"></textarea></label>
+    </div>
+    <div class="frow">
+      <label>Work agreed <textarea id="wo-work" rows="2" placeholder="Work to be carried out"></textarea></label>
+    </div>
+    <button onclick="window.print()">Print work order</button>
+  </fieldset>
+  <div class="card" id="wo-preview"></div>
+</section>
+
+</main>
+
+<footer class="no-print">
+  <div class="wrap">
+    <p>&copy; 2026 Mohamed Khaled &middot; Riyadh, Saudi Arabia</p>
+    <p style="margin-top:4px">The interactive tools on this site are sample demonstrations built for this portfolio. No customer data is collected; everything runs in your browser.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
